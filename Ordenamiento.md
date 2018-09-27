@@ -1,4 +1,4 @@
-Para comprobar el correcto funcionamiento de la librería de MPointer, se implementaron tres tipos de métodos de ordenamiento aplicados a la estructura de Lista Doble, que contienen en su interior Objetos MPointer.
+Para comprobar el correcto funcionamiento de la librería de MPointer, se implementaron tres tipos de métodos de ordenamiento aplicados a la estructura de Lista Doble, que contienen en su interior objetos MPointer.
 Los tres tipos de Ordenamiento que se utilizarán son QuickSort, BubbleSort e InsertionSort.
 El fin de aplicar los métodos de ordenamiento es que se compruebe que el Objeto MPointer permite albergar varios tipos de datos, que estos mismos se pueden extraer y leer de manera correcta sin embargo, no garantiza el correcto funcionamiento del MPointerGC.
 Además comprueba que la librería en sí misma funciona, ya que se puede importar de cierta manera, y que cualquier persona con el conocimiento suficiente pueda implementarla en sus respectivos proyectos.
