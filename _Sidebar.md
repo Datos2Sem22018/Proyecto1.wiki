@@ -1,3 +1,26 @@
 **Proyecto I - C!**
 
 * [Descripción](https://github.com/Datos2Sem22018/Proyecto1/wiki/Descripci%C3%B3n)
+
+**Planificación y Administración del Proyecto**
+
+*[Características, Historias de Usuario y Tareas]
+*[Distribución de Historias de Usuario por Criticalidad]
+*Plan de Iteraciones
+
+**Diagrama de Clases**
+
+**Descripción de las Estructuras desarrolladas**
+*[Lista Simple]
+*[Lista Doble]
+
+**Descripción de los Algoritmos utilizados**
+*[BubbleSort]
+*[QuickSort]
+*[InsertionSort]
+
+**Descripción de los Patrones utilizados**
+*[Singleton]
+
+**Problemas Encontrados** 
+ 
