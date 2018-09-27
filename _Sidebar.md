@@ -22,4 +22,5 @@
 * [Singleton](https://github.com/Datos2Sem22018/Proyecto1/wiki/Singleton)
 
 **Problemas Encontrados** 
+* [Bugs](https://github.com/Datos2Sem22018/Proyecto1/issues)
  
