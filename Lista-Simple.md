@@ -1,2 +1,2 @@
 ### Lista Simple
-Esta estructura 
+Esta estructura será utilizada por MPointerGC, debido a que MPointerGC guarda las direcciones de los MPointer conocidos, almacenándolos en esta estructura, también debe guardar las referencias 
