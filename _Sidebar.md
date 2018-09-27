@@ -12,7 +12,7 @@
 **Diagrama de Clases**
 
 **Descripción de las Estructuras desarrolladas**
-* [Lista Simple]
+* [Lista Simple] (https://github.com/Datos2Sem22018/Proyecto1/wiki/Lista-Simple)
 * [Lista Doble]
 
 **Descripción de los Algoritmos utilizados**
