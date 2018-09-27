@@ -1,1 +1,2 @@
-d
+### Singleton
+Este patrón de diseño es utilizado para la estructura elemental de MPointerGC, de esta manera, nos aseguramos que solo pueda existir un MPointerGC, puesto que solo debe haber un Garbage Collector, como solo puede haber una instancia única, el MPointerGC debe realizar la tarea en paralelo con los demás procesos, siendo el único que tenga las referencias y direcciones y pueda gestionarlas eficientemente sin que hayan duplicados ni errores.
