@@ -16,7 +16,7 @@
 * [Lista Doble](https://github.com/Datos2Sem22018/Proyecto1/wiki/Lista-Doble)
 
 **Descripción de los Algoritmos utilizados**
-* [Métodos]
+* [Métodos](https://github.com/Datos2Sem22018/Proyecto1/wiki/Ordenamiento)
 
 **Descripción de los Patrones utilizados**
 * [Singleton]
