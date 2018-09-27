@@ -16,9 +16,7 @@
 * [Lista Doble](https://github.com/Datos2Sem22018/Proyecto1/wiki/Lista-Doble)
 
 **Descripción de los Algoritmos utilizados**
-* [BubbleSort]
-* [QuickSort]
-* [InsertionSort]
+* [Métodos]
 
 **Descripción de los Patrones utilizados**
 * [Singleton]
