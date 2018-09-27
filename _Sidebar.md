@@ -13,7 +13,7 @@
 
 **Descripción de las Estructuras desarrolladas**
 * [Lista Simple](https://github.com/Datos2Sem22018/Proyecto1/wiki/Lista-Simple)
-* [Lista Doble]
+* [Lista Doble](https://github.com/Datos2Sem22018/Proyecto1/wiki/Lista-Doble)
 
 **Descripción de los Algoritmos utilizados**
 * [BubbleSort]
