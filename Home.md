@@ -1,7 +1,7 @@
 ![tec](http://plazareal.co.cr/wp-content/uploads/2018/05/Logo-TEC-Pagina-Interna.png)
 
 # C!
-* Algoritmos y Estructuras de Datos 2
+* Algoritmos y Estructuras de Datos II
 	* Profesor:
 		* Pedro Gutiérrez García
 	* Estudiantes:
