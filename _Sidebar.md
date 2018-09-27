@@ -19,7 +19,7 @@
 * [Métodos](https://github.com/Datos2Sem22018/Proyecto1/wiki/Ordenamiento)
 
 **Descripción de los Patrones utilizados**
-* [Singleton]
+* [Singleton](https://github.com/Datos2Sem22018/Proyecto1/wiki/Singleton)
 
 **Problemas Encontrados** 
  
