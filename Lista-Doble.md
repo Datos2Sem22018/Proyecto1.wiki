@@ -1,1 +1,2 @@
 ### Lista Doblemente Enlazada
+Esta estructura será utilizada con el fin de probar la librería de MPointer, haciendo uso de las listas doblemente enlazadas en algoritmos de ordenamiento, se deben crear las listas que contienen MPointer internamente para que los algortimos de ordenamiento se encarguen de usarlas para ordenar los MPointer que están almacenados.
