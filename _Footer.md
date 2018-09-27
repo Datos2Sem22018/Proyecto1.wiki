@@ -1,1 +1,1 @@
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiP17XExtrdAhWKt1kKHe-jArgQjRx6BAgBEAU&url=https%3A%2F%2Fwww.tec.ac.cr%2F&psig=AOvVaw20UFrO8TbLC_SW1txQjaWa&ust=1538115933611606
+https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png
