@@ -11,16 +11,16 @@
 **Diagrama de Clases**
 
 **Descripción de las Estructuras desarrolladas**
-*[Lista Simple]
-*[Lista Doble]
+* [Lista Simple]
+* [Lista Doble]
 
 **Descripción de los Algoritmos utilizados**
-*[BubbleSort]
-*[QuickSort]
-*[InsertionSort]
+* [BubbleSort]
+* [QuickSort]
+* [InsertionSort]
 
 **Descripción de los Patrones utilizados**
-*[Singleton]
+* [Singleton]
 
 **Problemas Encontrados** 
  
