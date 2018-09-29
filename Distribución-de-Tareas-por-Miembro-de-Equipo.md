@@ -44,6 +44,7 @@
 		* Implementar el algoritmo QuickSort para listas doblemente enlazadas que contienen MPointer.(**Karla**)
 		* Implementar el algoritmo InsertionSort para listas doblemente enlazadas que contienen MPointer. (**Karla**)
 <br />
+
 ### Segunda Iteración
 * Cliente
 	* Yo como usuario de MPointer quiero que el cliente llame al MPointer en el servidor.
