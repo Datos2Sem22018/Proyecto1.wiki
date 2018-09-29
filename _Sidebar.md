@@ -11,6 +11,7 @@
 * [Asignación de Tareas por Miembro de Equipo](https://github.com/Datos2Sem22018/Proyecto1/wiki/Distribuci%C3%B3n-de-Tareas-por-Miembro-de-Equipo)
 
 **Diagrama de Clases**
+* [Diagrama](https://github.com/Datos2Sem22018/Proyecto1/wiki/Diagrama-de-Clases)
 
 **Descripción de las Estructuras desarrolladas**
 * [Lista Simple](https://github.com/Datos2Sem22018/Proyecto1/wiki/Lista-Simple)
