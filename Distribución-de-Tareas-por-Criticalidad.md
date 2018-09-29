@@ -1,1 +1,1 @@
-![criticalidad}](https://github.com/Datos2Sem22018/Proyecto1/blob/master/Captura%20de%20pantalla%20de%202018-09-28%2020-06-34.png)
+![criticalidad](https://github.com/Datos2Sem22018/Proyecto1/blob/master/Selecci%C3%B3n_021.png)
